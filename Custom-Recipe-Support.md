@@ -28,14 +28,14 @@ Results in a recipe like [this](https://imgur.com/a/LYtlEII)
 Each <group> tag signifies a unique group of outputs that will be outputted as one group. Often this will only contain one item, but the flexibility is there if you would like to bundle outputs.
 
 ### Rolls
-This specifies the number of attempts at "rolling" the probability outputs per input. By default this number is 1, which is sufficient for most cases, but once again the flexibility is there if you would like
+This specifies the number of attempts at "rolling" the probability outputs per input. By default this number is 1, meaning that this parameter is **optional **. The default value which is sufficient for most cases, but once again the flexibility is there if you would like
 
 ### Output Items
 Each <item> tag signifies the actual item that is being outputted when its outer group is selected. Currently only element names are allowed like in the above example, but this may change in the future.
 
 
 ### Output Type
-If not specified, then the output type will be (type="relative") by default, meaning that all the probabilities will be added up and then the probability of each output group will be determined by its probability divided by the total. In the example above, the total probability is 3+2 = 5, so the group containing oxygen would have a 3/5, or 60% of outputting and the group containing iron would have a 2/5, or 40% chance of outputting.
+If not specified, then the output type will be (type="relative") by default, thus it is an **optional **attribute. Relative probability in this case means that all the probabilities will be added up and then the probability of each output group will be determined by its probability divided by the total. In the example above, the total probability is 3+2 = 5, so the group containing oxygen would have a 3/5, or 60% of outputting and the group containing iron would have a 2/5, or 40% chance of outputting.
 
 The alternative is (type="absolute") meaning that the group probabilities are each an absolute percentage. In other words, if in this fragment below there is a 15% chance that two oxygen will be outputted and a 40% chance one iron will be outputted regardless of what happens with the oxygen
 
