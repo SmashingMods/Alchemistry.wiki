@@ -51,6 +51,7 @@ The alternative is (type="absolute") meaning that the group probabilities are ea
 ## Remove Recipes
 
 Example:
+
     <?xml version="1.0" encoding="utf-8"?>
     <recipes>
     <recipe type="dissolver" action="remove">
@@ -63,3 +64,28 @@ Example:
 
 Either item names like minecraft:melon_block or oreDict names like logWood will work fine as seen above
 
+
+## Comprehensive Example
+
+All of our additions and removals can go in the same file, so your finished file may look something like this
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <recipes>
+    <recipe type="dissolver" action="remove">
+        <input>minecraft:melon_block</input>
+    </recipe>
+    <recipe type="dissolver" action="remove">
+        <input>logWood</input>
+    </recipe>
+    <recipe type="dissolver">
+        <input>minecraft:stick</input>
+        <output type="relative" rolls="3">
+            <group probability="1">
+                <item quantity="2">oxygen</item>
+            </group>
+            <group probability="1">
+                <item>iron</item>
+            </group>
+        </output>
+    </recipe>
+    </recipes>
