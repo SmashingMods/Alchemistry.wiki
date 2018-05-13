@@ -12,10 +12,10 @@ I have tried to explain this clearly, but if you have any troubles with the reci
     <recipe type="dissolver">
         <input>minecraft:stick</input>
         <output type="relative" rolls="3">
-            <group probability="3">
+            <group probability="1">
                 <item quantity="2">oxygen</item>
             </group>
-            <group probability="2">
+            <group probability="1">
                 <item>iron</item>
             </group>
         </output>
@@ -35,7 +35,7 @@ Each <item> tag signifies the actual item that is being outputted when its outer
 
 
 ### Output Type
-If not specified, then the output type will be (type="relative") by default, thus it is an **optional** attribute. Relative probability in this case means that all the probabilities will be added up and then the probability of each output group will be determined by its probability divided by the total. In the example above, the total probability is 3+2 = 5, so the group containing oxygen would have a 3/5, or 60% of outputting and the group containing iron would have a 2/5, or 40% chance of outputting.
+If not specified, then the output type will be (type="relative") by default, thus it is an **optional** attribute. Relative probability in this case means that all the probabilities will be added up and then the probability of each output group will be determined by its probability divided by the total. In the example above, if the probabillity would have been 3 for oxygen and 2 for iron, then the group containing oxygen would have a 3/5, or 60% of outputting and the group containing iron would have a 2/5, or 40% chance of outputting.
 
 The alternative is (type="absolute") meaning that the group probabilities are each an absolute percentage. In other words, if in this fragment below there is a 15% chance that two oxygen will be outputted and a 40% chance one iron will be outputted regardless of what happens with the oxygen
 
