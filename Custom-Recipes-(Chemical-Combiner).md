@@ -1,4 +1,4 @@
-Example below, more thorough explanation to follow
+Example below of adding a recipe and removing a recipe, more thorough explanation to come
 
     <recipes>
     <recipe type="combiner">
