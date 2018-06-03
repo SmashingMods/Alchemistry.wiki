@@ -1,6 +1,7 @@
 Example below of both adding and removing the same recipe, more thorough example to come
 
-<recipes>
+
+    <recipes>
     <recipe type="electrolyzer">
         <input quantity="100">lava</input>
         <electrolyte probability="20">logWood</electrolyte>
@@ -13,5 +14,5 @@ Example below of both adding and removing the same recipe, more thorough example
         <input quantity="100">lava</input>
         <electrolyte>logWood</electrolyte>
     </recipe>
-</recipes>
+    </recipes>
 
