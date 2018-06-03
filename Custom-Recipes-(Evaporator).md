@@ -2,7 +2,6 @@
 
 Examples below. A more thorough explaination should be available in the future
 
-    <?xml version="1.0" encoding="utf-8"?>
     <recipes>
 
     <recipe type="evaporator">
