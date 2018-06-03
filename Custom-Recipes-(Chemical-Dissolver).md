@@ -1,7 +1,6 @@
 # Chemical Dissolver
 
 ## Add Recipes
-    <?xml version="1.0" encoding="utf-8"?>
     <recipes>
     <recipe type="dissolver">
         <input>minecraft:stick</input>
@@ -46,7 +45,6 @@ The alternative is (type="absolute") meaning that the group probabilities are ea
 
 Example:
 
-    <?xml version="1.0" encoding="utf-8"?>
     <recipes>
     <recipe type="dissolver" action="remove">
         <input>minecraft:melon_block</input>
@@ -63,7 +61,6 @@ Either item names like minecraft:melon_block or oreDict names like logWood will 
 
 All of our additions and removals can go in the same file, so your finished file may look something like this
 
-    <?xml version="1.0" encoding="utf-8"?>
     <recipes>
     <recipe type="dissolver" action="remove">
         <input>minecraft:melon_block</input>
