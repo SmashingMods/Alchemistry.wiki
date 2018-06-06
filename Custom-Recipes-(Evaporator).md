@@ -6,9 +6,7 @@ Examples below. A more thorough explaination should be available in the future
 
     <recipe type="evaporator">
         <input quantity="200">lava</input>
-        <output>
-            <item quantity="2">hydrogen</item>
-        </output>
+        <output quantity="2">hydrogen</output>
     </recipe>
 
     <recipe type="evaporator" action="remove">
