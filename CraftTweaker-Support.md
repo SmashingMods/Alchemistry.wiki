@@ -1,4 +1,4 @@
-Basic [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) support is available for all machines as of v0.8.0
+Basic [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) support is available for all machines as of v0.8.0. If you are struggling you can either leave an issue or ask for assistance on my [discord server](https://discord.gg/UhWQB8a)
 
 ### Evaporator
 ```
