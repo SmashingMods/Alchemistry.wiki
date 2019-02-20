@@ -6,5 +6,5 @@ I have tried to explain these sections clearly, but if you have any troubles wit
 
 * [Custom Chemical Dissolver Recipes](https://github.com/al132mc/alchemistry/wiki/Custom-Recipes-(Chemical-Dissolver))
 * [Custom Chemical Combiner Recipes](https://github.com/al132mc/alchemistry/wiki/Custom-Recipes-(Chemical-Combiner))
-* [Custom Evaporator Recipes](https://github.com/al132mc/alchemistry/wiki/Custom-Recipes-(Evaporator))
+* [Custom Evaporator & Atomizer Recipes](https://github.com/al132mc/alchemistry/wiki/Custom-Recipes-(Evaporator-&-Atomizer))
 * [Custom Electrolyzer Recipes](https://github.com/al132mc/alchemistry/wiki/Custom-Recipes-(Electrolyzer))
