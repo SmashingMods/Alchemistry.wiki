@@ -33,10 +33,8 @@ mods.alchemistry.Combiner.addRecipe(<minecraft:redstone>,
     [<alchemistry:element:5>,<alchemistry:element:5>,null,
      <alchemistry:element:5>]);
 
-//mods.alchemistry.Combiner.removeRecipe(IItemStack[] input);
-mods.alchemistry.Combiner.removeRecipe(
-    [<alchemistry:element:5>*4,<alchemistry:element:5>*4,<alchemistry:element:5>*4,
-     <alchemistry:element:5>*4]);
+//mods.alchemistry.Combiner.removeRecipe(IItemStack output);
+mods.alchemistry.Combiner.removeRecipe(<minecraft:gold_ingot>);
 ```
 ### Electrolyzer
 ```
