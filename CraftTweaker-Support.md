@@ -2,7 +2,7 @@ Basic [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) sup
 
 ### Util
 
-using `mods.alchemistry.Util.get(..)` is an convenient alternative to looking up the meta value for all elements and compounds, but the conventional way i.e. `<alchemistry:compound:17>` still works fine
+Using `mods.alchemistry.Util.get(..)` is an convenient alternative to looking up the meta value for all elements and compounds, but the conventional way i.e. `<alchemistry:compound:17>` still works fine
 ```
 //mods.alchemistry.Util.get(String name);
 val strontiumCarbonate = mods.alchemistry.Util.get("strontium_carbonate");
