@@ -1,5 +1,15 @@
 Basic [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) support is available for all machines as of v0.8.0. If you are struggling you can either leave an issue or ask for assistance on my [discord server](https://discord.gg/UhWQB8a)
 
+### Util
+
+using `mods.alchemistry.Util.get(..)` is an convenient alternative to looking up the meta value for all elements and compounds, but the conventional way i.e. `<alchemistry:compound:17>` still works fine
+```
+//mods.alchemistry.Util.get(String name);
+val strontiumCarbonate = mods.alchemistry.Util.get("strontium_carbonate");
+
+val carbon = mods.alchemistry.Util.get("carbon");
+
+```
 ### Evaporator
 ```
 //mods.alchemistry.Evaporator.addRecipe(IItemStack output, ILiquidStack input);
