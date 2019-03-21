@@ -1,6 +1,41 @@
 Basic [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) support is available for all machines as of v0.8.0. If you are struggling you can either leave an issue or ask for assistance on my [discord server](https://discord.gg/UhWQB8a)
 
-### Util
+***
+
+### createElement
+
+```
+#loader alchemistry //This line is required when using createElement!
+
+//mods.alchemistry.Util.createElement(int atomicNumber, String name, String abbreviation, int red, int green, int blue);
+mods.alchemistry.Util.createElement(150,"vibranium","Vrb", 70, 90, 250);
+mods.alchemistry.Util.createElement(151,"unobtanium","Uno",30,54,69);
+```
+* Please use lowercase names
+* Pre-existing atomic numbers cannot be overwritten
+
+***
+
+### createCompound
+```
+#loader alchemistry //This line is required when using createCompound!
+
+//mods.alchemistry.Util.createCompound(int meta, String name, int red, int green, int blue, Object[][] components);
+mods.alchemistry.Util.createCompound(1000, "vibranium sufide", 20, 69, 185,
+[["vibranium", 1],
+ ["sulfur", 3]]);
+
+mods.alchemistry.Util.createCompound(1001, "vibranium oxide",35, 140, 215,
+[["vibranium", 
+```
+* Please use lowercase names
+* The components field requires each entry to be an array like so ["cellulose", 5], indicating the element/compound and it's quantity. String arguments are used here rather than itemstacks as a way to ensure that only elements/compounds are used.
+* The meta field is required to ensure that your new compounds have an unchangeable identifier even when other compounds are created or removed. Each compound must have a unique meta value. At the time of this writing, the mod only uses the meta values from about 0 to 35, but I would start numbering your meta at 1000 (like seen above) or higher to ensure that your custom compounds never clash with Alchemistry's internal recipes
+
+
+***
+
+### get
 
 Using `mods.alchemistry.Util.get(..)` is an convenient alternative to looking up the meta value for all elements and compounds, but the conventional way i.e. `<alchemistry:compound:17>` still works fine
 ```
@@ -10,6 +45,9 @@ val strontiumCarbonate = mods.alchemistry.Util.get("strontium_carbonate");
 val carbon = mods.alchemistry.Util.get("carbon");
 
 ```
+
+***
+
 ### Evaporator
 ```
 //mods.alchemistry.Evaporator.addRecipe(IItemStack output, ILiquidStack input);
@@ -18,6 +56,8 @@ mods.alchemistry.Evaporator.addRecipe(<minecraft:stone>,<liquid:lava>*250);
 //mods.alchemistry.Evaporator.removeRecipe(ILiquidStack input); //Will work regardless of quantity
 mods.alchemistry.Evaporator.removeRecipe(<liquid:milk>);
 ```
+
+***
 
 ### Atomizer
 ```
@@ -28,6 +68,8 @@ mods.alchemistry.Atomizer.addRecipe(<minecraft:redstone>,<liquid:beryllium>*500)
 mods.alchemistry.Atomizer.removeRecipe(<liquid:iron>);
 ```
 
+***
+
 ### Liquifier
 ```
 //mods.alchemistry.Liquifier.addRecipe(ILiquidStack output, IItemStack input);
@@ -35,6 +77,8 @@ mods.alchemistry.Liquifier.addRecipe(<liquid:beryllium>*100,<alchemistry:element
 
 //mods.alchemistry.Liquifier.removeRecipe(IItemStack input);
 ```
+
+***
 
 ### Chemical Combiner
 ```
@@ -46,6 +90,9 @@ mods.alchemistry.Combiner.addRecipe(<minecraft:redstone>,
 //mods.alchemistry.Combiner.removeRecipe(IItemStack output);
 mods.alchemistry.Combiner.removeRecipe(<minecraft:gold_ingot>);
 ```
+
+***
+
 ### Electrolyzer
 ```
 //mods.alchemistry.Electrolyzer.addRecipe(ILiquidStack input, IItemStack electrolyte, int electrolyteConsumptionChance, IItemStack output1, IItemStack output2, @Nullable IItemStack output3, @Nullable int output3Chance, @Nullable IItemStack output4, @Nullable int output4Chance);
@@ -65,6 +112,8 @@ mods.alchemistry.Dissolver.addRecipe(<minecraft:dye:9>, false, 5,
 //mods.alchemistry.Dissolver.removeRecipe(IIngredient input);
 mods.alchemistry.Dissolver.removeRecipe(<minecraft:ender_pearl>);
 ```
+
+**To ease in the development of modifying existing dissolver recipes there is a command, simply _/dissolver_ that will fetch the crafttweaker recipe for the item that you are holding and copy it into your clipboard**
 
 The probabilityGroups parameter refer to an array of arrays with an int followed by any # of itemstacks. The int refers to the probability for its group. Hopefully the example above makes this easier to understand
 
