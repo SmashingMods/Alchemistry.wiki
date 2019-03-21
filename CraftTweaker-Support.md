@@ -13,6 +13,7 @@ mods.alchemistry.Util.createElement(151,"unobtanium","Uno",30,54,69);
 ```
 * Please use lowercase names
 * Pre-existing atomic numbers cannot be overwritten
+* The '#loader alchemistry' line is required at the top of the file. This file can only be used to create elements and compounds, other recipes must be put in other files.
 
 ***
 
@@ -29,6 +30,7 @@ mods.alchemistry.Util.createCompound(1001, "vibranium oxide",35, 140, 215,
 [["vibranium", 
 ```
 * Please use lowercase names
+* The '#loader alchemistry' line is required at the top of the file. This file can only be used to create elements and compounds, other recipes must be put in other files.
 * The components field requires each entry to be an array like so ["cellulose", 5], indicating the element/compound and it's quantity. String arguments are used here rather than itemstacks as a way to ensure that only elements/compounds are used.
 * The meta field is required to ensure that your new compounds have an unchangeable identifier even when other compounds are created or removed. Each compound must have a unique meta value. At the time of this writing, the mod only uses the meta values from about 0 to 35, but I would start numbering your meta at 1000 (like seen above) or higher to ensure that your custom compounds never clash with Alchemistry's internal recipes
 
