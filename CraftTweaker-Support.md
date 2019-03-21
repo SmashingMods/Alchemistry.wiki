@@ -101,6 +101,7 @@ mods.alchemistry.Electrolyzer.addRecipe(<liquid:water>*400,<minecraft:stone>,10,
 //mods.alchemistry.Electrolyzer.removeRecipe(ILiquidStack input, IItemStack electrolyte);
 mods.alchemistry.Electrolyzer.removeRecipe(<liquid:water>*125,<alchemistry:compound:13>);
 ```
+***
 
 ### Dissolver
 ```
