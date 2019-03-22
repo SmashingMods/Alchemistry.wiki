@@ -120,6 +120,6 @@ mods.alchemistry.Dissolver.removeRecipe(<minecraft:ender_pearl>);
 
 The probabilityGroups parameter refer to an array of arrays with an double followed by any # of itemstacks. The double refers to the probability for its group. Hopefully the example above makes this easier to understand
 
-If relative probability is true, then each probability will be calculated based on the sum of all of the probabilities. In the example above that would mean there is a 33.3% chance of outputting stone each roll and a 66.6% chance of outputting a sand and an iron ore each roll. 
+**If relative probability is true**, then each probability will be calculated based on the sum of all of the probabilities. In the example above that would mean there is a 33.3% chance of outputting stone each roll and a 66.6% chance of outputting a sand and an iron ore each roll. 
 
-If relative probability is false, then these numbers are absolute percentages i.e. a 10% chance of outputting stone and a 20% chance of outputting sand and iron ore (regardless of whether or not stone was outputted). Floating-point probabilities are supported, so 4.5 would mean 4.5%
+**If relative probability is false**, then these numbers are absolute percentages i.e. a 10% chance of outputting stone and a 20% chance of outputting sand and iron ore (regardless of whether or not stone was outputted). Floating-point probabilities are supported, so 4.5 would mean 4.5%
