@@ -57,6 +57,8 @@ mods.alchemistry.Evaporator.addRecipe(<minecraft:stone>,<liquid:lava>*250);
 
 //mods.alchemistry.Evaporator.removeRecipe(ILiquidStack input); //Will work regardless of quantity
 mods.alchemistry.Evaporator.removeRecipe(<liquid:milk>);
+
+mods.alchemistry.Evaporator.removeAllRecipes();
 ```
 
 ***
@@ -68,6 +70,8 @@ mods.alchemistry.Atomizer.addRecipe(<minecraft:redstone>,<liquid:beryllium>*500)
 
 //mods.alchemistry.Atomizer.removeRecipe(ILiquidStack input); //Will work regardless of quantity
 mods.alchemistry.Atomizer.removeRecipe(<liquid:iron>);
+
+mods.alchemistry.Atomizer.removeAllRecipes();
 ```
 
 ***
@@ -78,6 +82,8 @@ mods.alchemistry.Atomizer.removeRecipe(<liquid:iron>);
 mods.alchemistry.Liquifier.addRecipe(<liquid:beryllium>*100,<alchemistry:element:5>);
 
 //mods.alchemistry.Liquifier.removeRecipe(IItemStack input);
+
+mods.alchemistry.Liquifier.removeAllRecipes();
 ```
 
 ***
@@ -91,6 +97,8 @@ mods.alchemistry.Combiner.addRecipe(<minecraft:redstone>,
 
 //mods.alchemistry.Combiner.removeRecipe(IItemStack output);
 mods.alchemistry.Combiner.removeRecipe(<minecraft:gold_ingot>);
+
+mods.alchemistry.Combiner.removeAllRecipes();
 ```
 
 ***
@@ -102,6 +110,8 @@ mods.alchemistry.Electrolyzer.addRecipe(<liquid:water>*400,<minecraft:stone>,10,
 
 //mods.alchemistry.Electrolyzer.removeRecipe(ILiquidStack input, IItemStack electrolyte);
 mods.alchemistry.Electrolyzer.removeRecipe(<liquid:water>*125,<alchemistry:compound:13>);
+
+mods.alchemistry.Electrolyzer.removeAllRecipes();
 ```
 ***
 
@@ -114,6 +124,8 @@ mods.alchemistry.Dissolver.addRecipe(<minecraft:dye:9>, false, 5,
 
 //mods.alchemistry.Dissolver.removeRecipe(IIngredient input);
 mods.alchemistry.Dissolver.removeRecipe(<minecraft:ender_pearl>);
+
+mods.alchemistry.Dissolver.removeAllRecipes();
 ```
 
 **To ease in the development of modifying existing dissolver recipes there is a command, simply _/dissolver_ that will fetch the crafttweaker recipe for the item that you are holding and copy it into your clipboard**
