@@ -90,6 +90,7 @@ mods.alchemistry.Liquifier.removeAllRecipes();
 ***
 
 ### Chemical Combiner
+(Supports [Game Stages](https://minecraft.curseforge.com/projects/game-stages))
 ```
 //mods.alchemistry.Combiner.addRecipe(IItemStack output, IItemstack[] input);
 mods.alchemistry.Combiner.addRecipe(<minecraft:redstone>,
@@ -100,6 +101,13 @@ mods.alchemistry.Combiner.addRecipe(<minecraft:redstone>,
 mods.alchemistry.Combiner.removeRecipe(<minecraft:gold_ingot>);
 
 mods.alchemistry.Combiner.removeAllRecipes();
+
+//These 2 methods are available when game stages is present
+mods.alchemistry.Combiner.addStagedRecipe(IItemStack output, IItemstack[] input, String stage);
+
+//For existing recipes
+mods.alchemistry.Combiner.setAsStaged(IItemStack output, String stage);
+
 ```
 
 ***
